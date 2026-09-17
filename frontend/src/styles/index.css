@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: 'Nohemi ExtraBold';
+    src: url('../assets/fonts/Nohemi-ExtraBold.ttf') format('truetype');
+    font-weight: 800;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../assets/fonts/Inter-VariableFont.ttf');
+}
+
+@font-face {
+    font-family: 'Satisfy Regular';
+    src: url('../assets/fonts/Satisfy-Regular.ttf');
+}
+
+@theme {
+    --color-bg: #050703;
+    --font-nohemi: 'Nohemi ExtraBold', sans-serif;
+    --font-inter: 'Inter', sans-serif;
+    --font-satisfy: 'Satisfy Regular', cursive;
+    --spacing-navbar: 90px;
+}
+
+body {
+    background-color: var(--color-bg);
+    background-image: url("https://www.transparenttextures.com/patterns/worn-dots.png");
+}
