@@ -29,3 +29,11 @@ body {
     background-color: var(--color-bg);
     background-image: url("https://www.transparenttextures.com/patterns/worn-dots.png");
 }
+
+section {
+    padding-block: clamp(4rem, 12vh, 8rem);
+}
+
+body #home {
+    min-height: 100svh;
+}

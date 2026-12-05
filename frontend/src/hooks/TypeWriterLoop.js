@@ -4,7 +4,7 @@ function TypeWriterLoop(frases, velocidadeDigitar = 150, velocidadeApagar = 100,
   const [textoExibido, setTextoExibido] = useState('');
   const [fraseIndex, setFraseIndex] = useState(0);
   const [apagando, setApagando] = useState(false);
-
+  
   useEffect(() => {
     const fraseAtual = frases[fraseIndex];
     const velocidade = apagando ? velocidadeApagar : velocidadeDigitar;
@@ -21,7 +21,7 @@ function TypeWriterLoop(frases, velocidadeDigitar = 150, velocidadeApagar = 100,
         const novoTexto = fraseAtual.substring(0, textoExibido.length - 1);
         setTextoExibido(novoTexto);
 
-        if (novoTexto === '') {
+        if (novoTexto.length === 1) {
           setApagando(false);
           setFraseIndex((prev) => (prev + 1) % frases.length);
         }

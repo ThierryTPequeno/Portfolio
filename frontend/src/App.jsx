@@ -1,18 +1,14 @@
 import Hero from './components/Hero'
-import Navbar from './components/Navbar'
+import Home from './components/Home'
+import About from './components/About'
 
 function App() {
 
   return (
     <>
-      <Navbar />
-
-       <section id="home">
-        <Hero></Hero>
-       </section>
-
-      <section id="about">
-      </section>
+      <Hero></Hero>
+      <Home></Home>
+      <About></About>
     </>
   )
 }
